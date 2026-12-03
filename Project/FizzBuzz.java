@@ -3,6 +3,8 @@ import java.util.List;
 
 public class FizzBuzz {
     
+    private static final int MAX = 100;
+
     public String convert(int n) {
         if (n % 15 == 0) return "FizzBuzz";
         return String.valueOf(n);
@@ -10,7 +12,7 @@ public class FizzBuzz {
 
     public List<String> generate() {
         List<String> results = new ArrayList<>();
-        for (int i = 1; i <= 100; i++) {
+        for (int i = 1; i <= MAX; i++) {
             results.add(convert(i));
         }
         return results;
