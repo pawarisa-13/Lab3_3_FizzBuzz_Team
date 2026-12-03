@@ -8,4 +8,9 @@ class FizzBuzzTest {
     void normalNumber_returnsNumber() {
         assertEquals("1", fb.convert(1));
     }
-}
+    @Test
+    void multipleOf5_returnsBuzz() {
+        assertEquals("Buzz", fb.convert(5));
+        assertEquals("Buzz", fb.convert(10));
+    }
+}   
