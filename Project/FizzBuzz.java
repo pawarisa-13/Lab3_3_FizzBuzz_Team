@@ -5,4 +5,8 @@ public class FizzBuzz {
         }
         return String.valueOf(n);
     }
+    
+    private boolean isFizz(int n) {
+        return n % 3 == 0;
+    }
 }
