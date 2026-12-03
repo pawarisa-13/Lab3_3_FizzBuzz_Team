@@ -1,5 +1,8 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+import java.util.List;
 
 class FizzBuzzTest {
     private final FizzBuzz fb = new FizzBuzz();
@@ -20,4 +23,18 @@ class FizzBuzzTest {
         assertEquals("Buzz", fb.convert(5));
         assertEquals("Buzz", fb.convert(10));
     }
-}   
+   
+    @ParameterizedTest
+    @ValueSource(ints = {15, 30, 45, 60, 75, 90})
+    void multiplesOf15_returnFizzBuzz(int n) {
+        assertEquals("FizzBuzz", fb.convert(n));
+    }
+
+    @Test
+    void generate_returns100Results() {
+        List<String> results = fb.generate();
+        assertEquals(100, results.size());
+        assertEquals("1", results.get(0));
+        assertEquals("FizzBuzz", results.get(14));
+    }
+}
