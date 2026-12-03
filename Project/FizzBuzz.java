@@ -1,8 +1,9 @@
 public class FizzBuzz {
     public String convert(int n) {
-        if (n % 3 == 0) {
+        if (isFizz(n)) {
             return "Fizz";
         }
+        if (n % 5 == 0) return "Buzz";
         return String.valueOf(n);
     }
     

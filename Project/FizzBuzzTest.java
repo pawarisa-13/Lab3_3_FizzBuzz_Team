@@ -15,4 +15,9 @@ class FizzBuzzTest {
         assertEquals("Fizz", fb.convert(6));
         assertEquals("Fizz", fb.convert(9));
     }
-}
+    @Test
+    void multipleOf5_returnsBuzz() {
+        assertEquals("Buzz", fb.convert(5));
+        assertEquals("Buzz", fb.convert(10));
+    }
+}   
